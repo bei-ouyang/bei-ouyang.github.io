@@ -1,0 +1,186 @@
+:root {
+  color-scheme: light;
+  background: #fff;
+  color: #212529;
+  font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+  scroll-padding-top: 1rem;
+}
+
+body {
+  max-width: 48rem;
+  margin: 3rem auto;
+  padding: 0 1.25rem;
+}
+
+h1, h2, h3, p, ul, figure {
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #dedede;
+}
+
+.portrait {
+  flex: 0 0 auto;
+  width: 10rem;
+  height: auto;
+  border-radius: .25rem;
+}
+
+h1 {
+  font-size: 2.15rem;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: .35rem 0 .7rem;
+  color: #51565b;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+}
+
+.profile-links {
+  margin-bottom: .65rem;
+}
+
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+}
+
+.profile-links svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+section, footer {
+  margin-top: 1.9rem;
+}
+
+section:first-child {
+  margin-top: 0;
+}
+
+p + p {
+  margin-top: .65rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin-bottom: .45rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-top: .9rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li + li {
+  margin-top: .35rem;
+}
+
+#publications li + li {
+  margin-top: .65rem;
+}
+
+.project-list {
+  padding: 0;
+  list-style: none;
+}
+
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 11.5rem;
+  align-items: start;
+  gap: .65rem 1.25rem;
+}
+
+.project + .project {
+  margin-top: .95rem;
+  padding-top: .95rem;
+  border-top: 1px solid #e8e8e8;
+}
+
+.project img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project figcaption {
+  margin-top: .25rem;
+  color: #51565b;
+  font-size: .85rem;
+  line-height: 1.4;
+}
+
+.publication-details {
+  display: block;
+  color: #51565b;
+}
+
+footer nav {
+  margin-top: .6rem;
+}
+
+.contact-emails {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: #17457a;
+  text-underline-offset: .16em;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  top: .5rem;
+  left: 1rem;
+  padding: .25rem .5rem;
+  background: #fff;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+@media (max-width: 36rem) {
+  body {
+    margin-block: 1.6rem;
+  }
+
+  .portrait {
+    width: 6.5rem;
+  }
+
+  .project {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project figure {
+    max-width: 12rem;
+  }
+}
